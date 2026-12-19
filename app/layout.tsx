@@ -6,8 +6,8 @@ const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 const space = Space_Grotesk({ subsets: ["latin"], variable: "--font-space" });
 
 export const metadata: Metadata = {
-  title: "Reino dos Macacos",
-  description: "Página inicial sobre macacos e primatas.",
+  title: "Em construção",
+  description: "Página em construção.",
 };
 
 export default function RootLayout({
