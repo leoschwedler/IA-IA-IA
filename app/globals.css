@@ -1,0 +1,25 @@
+/* Layout: cabeçalho grande, grade de cartões de espécies, rodapé curto */
+:root{--bg:#f3f6ec;--fg:#23301c;--muted:#5d6b52;--accent:#c4661f;--card:#ffffff;--line:#d9e0cc;--leaf:#3f6b2e}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#141b11;--fg:#e8efdc;--muted:#a1b093;--accent:#f0944a;--card:#1d2719;--line:#2d3b27;--leaf:#8fc36f;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#141b11;--fg:#e8efdc;--muted:#a1b093;--accent:#f0944a;--card:#1d2719;--line:#2d3b27;--leaf:#8fc36f;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--font-inter),system-ui,sans-serif;line-height:1.6;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0}
+.wrap{max-width:960px;margin:0 auto}
+header{padding-block:56px 32px}
+.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:.75rem;color:var(--leaf);font-weight:600}
+h1{font-family:var(--font-space),system-ui,sans-serif;font-size:clamp(2.4rem,7vw,4.5rem);line-height:1.05;margin:.3em 0;text-wrap:balance}
+h1 span{color:var(--accent)}
+.lead{max-width:60ch;color:var(--muted);font-size:1.1rem}
+.big{font-size:5rem;line-height:1}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;padding-block:16px 32px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.card .face{font-size:3.2rem;line-height:1}
+.card h2{font-family:var(--font-space),system-ui,sans-serif;font-size:1.25rem;margin:.2em 0 0}
+.card .sci{font-style:italic;color:var(--muted);font-size:.85rem}
+.card p{margin:.3em 0 0;font-size:.95rem}
+.facts{display:flex;flex-wrap:wrap;gap:8px 24px;padding:20px 0;border-block:1px solid var(--line);font-variant-numeric:tabular-nums}
+.facts div{min-width:0}
+.facts b{display:block;font-family:var(--font-space),system-ui,sans-serif;font-size:1.6rem;color:var(--accent)}
+.facts small{color:var(--muted)}
+footer{padding-block:32px 48px;color:var(--muted);font-size:.9rem}
+a{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
