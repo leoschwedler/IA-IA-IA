@@ -1,6 +1,6 @@
 # Reino dos Macacos
 
-Site de página única sobre macacos e primatas, feito para estudo e em português do Brasil. Apresenta uma introdução, alguns números curiosos e uma grade de cartões com espécies (nome, nome científico e uma descrição curta).
+Site de página única em Next.js. Hoje mostra uma página "em construção" (aviso, barra de progresso e lista de etapas); antes era uma página sobre macacos e primatas, e o nome do projeto ainda vem dela.
 
 Versões, dependências e scripts estão no `package.json`: consulte lá em vez de assumir. Não atualize Next.js, React ou TypeScript sem o usuário pedir.
 
@@ -8,21 +8,20 @@ Versões, dependências e scripts estão no `package.json`: consulte lá em vez 
 
 - Next.js com App Router: as rotas ficam em `app/`. Hoje existe só a página inicial.
 - `app/layout.tsx` define o idioma, os metadados e as fontes (carregadas com `next/font`).
-- `app/page.tsx` tem o conteúdo da página. Os dados (lista de espécies e números curiosos) ficam em arrays no topo do arquivo, e o JSX só percorre esses arrays. Para adicionar uma espécie, inclua um item na lista, sem copiar markup.
+- `app/page.tsx` tem o conteúdo da página. As listas (como as etapas de andamento) ficam em arrays no topo do arquivo, e o JSX só percorre esses arrays, sem copiar markup.
 - `app/globals.css` tem todos os estilos, em CSS puro, sem Tailwind nem biblioteca de componentes.
 
 ## Visual
 
-- Tema verde de floresta com um acento laranja, nos modos claro e escuro (segue o sistema via `prefers-color-scheme`).
+- Tema de obra, com fundo de planta técnica, fitas de alerta amarelas e acento amarelo, nos modos claro e escuro (segue o sistema via `prefers-color-scheme`).
 - Toda cor vem de um token CSS (`--bg`, `--fg`, `--accent`...). Nunca use uma cor fixa nos componentes, para os dois temas continuarem funcionando.
 - Layout simples e responsivo: deve funcionar bem em celular, sem rolagem horizontal.
-- Os cartões de espécies usam emoji como ilustração, marcados com `aria-hidden`.
+- Emojis usados como ilustração levam `aria-hidden`.
 
 ## Conteúdo
 
 - Todo texto do site em português do Brasil, com acentuação correta.
-- Informações sobre os animais devem ser verdadeiras (nome científico e curiosidades conferidos). Na dúvida, avise o usuário em vez de inventar.
-- Descrições curtas, de uma a duas frases.
+- Informações factuais devem ser verdadeiras. Na dúvida, avise o usuário em vez de inventar.
 
 ## Convenções de trabalho
 
