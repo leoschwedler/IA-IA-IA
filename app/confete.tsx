@@ -14,10 +14,13 @@ export default function Confete() {
   const [ativo, setAtivo] = useState(false);
 
   useEffect(() => {
-    const reduzir = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const reduzir = window.matchMedia(
+      "(prefers-reduced-motion: reduce)",
+    ).matches;
     if (reduzir) return;
 
-    const medir = () => setTamanho({ w: window.innerWidth, h: window.innerHeight });
+    const medir = () =>
+      setTamanho({ w: window.innerWidth, h: window.innerHeight });
     const iniciar = () => {
       medir();
       setAtivo(true);
