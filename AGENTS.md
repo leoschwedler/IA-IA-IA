@@ -27,5 +27,6 @@ Versões, dependências e scripts estão no `package.json`: consulte lá em vez 
 
 - Respostas e mensagens em português do Brasil.
 - Commits no padrão Conventional Commits (`feat:`, `fix:`, `docs:`...), enviados direto para a branch `main`.
+- O código é formatado com Prettier (`npm run format`; `npm run format:check` só confere).
 - Antes de enviar uma mudança, rode `npm run lint` e `npm run build`, que também valida o TypeScript. O ESLint usa a config do Next (`eslint.config.mjs`).
 - Mantenha este arquivo sem versões nem números que mudem com o tempo.
