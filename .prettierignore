@@ -1,0 +1,10 @@
+.next
+node_modules
+out
+build
+.idea
+.agents
+.claude
+package-lock.json
+skills-lock.json
+next-env.d.ts
