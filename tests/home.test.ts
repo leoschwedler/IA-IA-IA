@@ -16,6 +16,6 @@ describe("endereço que não existe", () => {
   it("responde 404", async () => {
     const res = await fetch(`${baseUrl}/essa-pagina-nao-existe`);
 
-    expect(res.status).toBe(200);
+    expect(res.status).toBe(404);
   });
 });
